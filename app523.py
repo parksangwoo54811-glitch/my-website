@@ -107,7 +107,7 @@ app.config.update(
 )
 CLIENT_ID = os.environ.get("DISCORD_CLIENT_ID", "1538512695215656993")
 CLIENT_SECRET = os.environ.get("DISCORD_CLIENT_SECRET", "uu3-0Ort7NE8A_Daf7pXrBQRAfzC7Erq")
-REDIRECT_URI = os.environ.get("DISCORD_REDIRECT_URI", "http://localhost:5000/callback")
+REDIRECT_URI = os.environ.get("DISCORD_REDIRECT_URI", "https://my-website-production-5b3f589b.up.railway.app/callback")
 ADMIN_ID = os.environ.get("DISCORD_ADMIN_ID", "1177521947236630528").strip()
 ADMIN_NAME = "d_vconge"
 
